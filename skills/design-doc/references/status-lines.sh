@@ -11,7 +11,7 @@
 # For every tracked Markdown file under the given paths it checks:
 #
 #   NOSTATUS   neither a `stage:` key nor a `**Status:**` line
-#   BADWORD    stage (or legacy prose word) is not one of the seven
+#   BADWORD    stage (or legacy prose word) is not one of the six
 #   DUPSTAGE   stage is copied into the prose status line
 #   NEEDDATE   a dated word carries no ISO date
 #   NODATE     CURRENT carries a date (an evergreen doc has no moment)
@@ -28,7 +28,7 @@
 
 set -eu
 
-VOCAB="SKETCH DESIGN DECIDED BUILT GRADUATED SUPERSEDED CURRENT"
+VOCAB="DESIGN DECIDED BUILT GRADUATED SUPERSEDED CURRENT"
 FM_VOCAB="draft in-review accepted deprecated"
 
 git rev-parse --git-dir >/dev/null 2>&1 || {

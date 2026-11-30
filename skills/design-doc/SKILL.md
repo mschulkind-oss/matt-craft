@@ -122,7 +122,7 @@ Delegating is a complete specification. Silence is not. Those three are the only
 
 Altitude says implementation material belongs in an **`implementation-plan`**. The trap is timing: the plan is completed later, so while the design is being argued the material has nowhere to go — and it lands here, in the doc that was supposed to stay at altitude. Fix the timing. **Open the plan as a seed the moment the first piece of it surfaces.**
 
-It lands beside the design, same basename plus `-plan` — `docs/design/<topic>-plan.md` — stamped with `stage: SKETCH` in frontmatter and `**Status:** 2026-09-05 — seeded during design; not a hand-off, and incomplete until the design is accepted.` The seed sits in the planning tree and takes [a status line](#status--the-word-names-what-is-owed) like everything else there.
+It lands beside the design, same basename plus `-plan` — `docs/design/<topic>-plan.md` — stamped with `stage: DESIGN` and `status: draft` in frontmatter and `**Status:** 2026-09-05 — seeded during design; not a hand-off, and incomplete until the design is accepted.` The seed sits in the planning tree and takes [a status line](#status--the-word-names-what-is-owed) like everything else there.
 
 **Seed, not plan.** The designer is expensive and is here to think, not to survey the tree. The seed holds what the design work *happened to surface*; it is never filled by going looking. If an entry would need a search to write, the seed gets the search as a note — "check whether `X` still exists before relying on it" — and the planner does it later. Writing the map, the reuse survey, the traps, the tests, or the build order here is the failure this rule prevents: it spends the designer's context on work a mid-tier planner does better and cheaper, once the rulings are in.
 
@@ -130,7 +130,7 @@ It lands beside the design, same basename plus `-plan` — `docs/design/<topic>-
 
 **What to push into it.** Anything that surfaced during design, is worth keeping, and the user does not need to rule on: dependency and library notes, a schema or signature sketch, migration mechanics, packaging and rollout detail, sequencing below the design's altitude, and the "check whether `X` still exists" notes above.
 
-**What it is not.** It is **not a hand-off artifact**, and an agent must not build from it while it is stamped `SKETCH`. A real plan's product is codebase knowledge — the map, the reuse, the traps — and only an agent that has just read the tree can write it. The seed is a parking lot that keeps this doc clean; **`implementation-plan`** owns the gate that turns it into a plan (*The seed stage*) and the planner who works it.
+**What it is not.** It is **not a hand-off artifact**, and an agent must not build from it while it is a seed (`stage: DESIGN`, `status: draft`). A real plan's product is codebase knowledge — the map, the reuse, the traps — and only an agent that has just read the tree can write it. The seed is a parking lot that keeps this doc clean; **`implementation-plan`** owns the gate that turns it into a plan (*The seed stage*) and the planner who works it.
 
 > [!IMPORTANT]
 > **No design decision is ever made in the seed.** If writing an entry means choosing behavior — something a reasonable implementer could do differently and get a system that behaves differently — it is not a seed entry. It is an `OQ-N` here. The seed holds settled-but-boring material; it is never where a decision hides.
@@ -227,8 +227,7 @@ one authoritative value. Vantage reads the stage only from `stage:`, so a legacy
 
 | Word | What is owed | Stamp |
 | :--- | :--- | :--- |
-| `SKETCH` | Nothing yet — thinking out loud, and nobody should act on it | ISO date |
-| `DESIGN` | A **ruling** from the user | ISO date |
+| `DESIGN` | A **ruling** from the user (use `status: draft` while rough or seeded) | ISO date |
 | `DECIDED` | **Work.** Every ruling is in; nothing is built. On a design doc the first work owed is the plan, completed by the planner; on the plan, the build | ISO date |
 | `BUILT` | Nothing. It is a [graduation candidate](#graduation-is-the-cue-and-there-is-no-second-one) | ISO date, commit, and a [measurement clause](#a-built-claim-carries-a-measurement-clause) |
 | `GRADUATED` / `SUPERSEDED` | Terminal — this is no longer the live copy, and the line links to what is | ISO date |
@@ -289,13 +288,12 @@ it visible.
 
 Set `next` to one concrete next step and `depends-on` to actual doc-relative dependencies,
 optionally with a live question anchor. Keep detailed gates and evidence in the body.
-For Vantage repositories using this vocabulary, declare all seven words in `.vantage.toml`,
+For Vantage repositories using this vocabulary, declare all six words in `.vantage.toml`,
 mapping each to `open`, `ready`, `built`, or `done` (no longer a live proposal); declaring
-fewer fails every `SKETCH` plan or `CURRENT` reference on `planning/stage-vocabulary`:
+fewer fails every `DESIGN` plan or `CURRENT` reference on `planning/stage-vocabulary`:
 
 ```toml
 [planning.stages]
-SKETCH = "open"
 DESIGN = "open"
 DECIDED = "ready"
 BUILT = "built"
@@ -398,7 +396,7 @@ Design documents evolve through two phases, and then leave this skill twice:
 ┌─────────────────────────────────────────────────────────┐
 │ Phase 1: Deliberating (designer)                        │
 │ • Full OQ scaffolding (leanings, stakes, context)       │
-│ • SKETCH / DESIGN  —  frontmatter: draft / in-review    │
+│ • DESIGN  —  frontmatter: draft / in-review             │
 │ • User rules on open questions in-doc                   │
 │ • Plan seed: only what the design work surfaced         │
 └────────────────────────────┬────────────────────────────┘
@@ -415,7 +413,7 @@ Design documents evolve through two phases, and then leave this skill twice:
                              ▼ Design accepted, no question open
 ┌─────────────────────────────────────────────────────────┐
 │ Hand-off: the seed becomes a plan (planner)             │
-│ • The plan is still `SKETCH`; nothing may build from it │
+│ • The plan is still a seed (`draft`); nothing builds    │
 │ • Planner reads the tree at a stamped commit            │
 │ • Map, reuse, traps, tasks, gates → plan: DECIDED       │
 │ • This is the stage between accepted and built          │

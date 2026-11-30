@@ -135,7 +135,7 @@ Living document, revisited often. Each pass should leave it **better, not just l
     discovery/pinning, and index verification; use `--roadmap <path>` to check a roadmap other than the default, rather than assuming a root-only file.
   - Keep stakes and leaning here. Put the single most useful agent investigation in this
     file's one-line `next:`; a file has one next step, not one per idea.
-  - While any idea or question is live, use an open-role stage (`SKETCH` with **`design-doc`**'s
+  - While any idea or question is live, use an open-role stage (`DESIGN` with **`design-doc`**'s
     mapping) or leave it unset. A `done` role hides questions, it does not answer them.
 
 ## Fan-out production

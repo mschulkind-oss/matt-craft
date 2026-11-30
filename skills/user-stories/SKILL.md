@@ -70,7 +70,7 @@ Every user story document follows this structure:
 ---
 title: "User Stories: [Topic]"
 status: draft
-stage: SKETCH   # a word the repo declares under [planning.stages], if it declares any
+stage: DESIGN   # a word the repo declares under [planning.stages], if it declares any
 next: "Rule OQ-1 — [what waits on it]"
 depends-on:     # only what the story actually waits on; omit the key when nothing
   - ../design/[topic].md

@@ -21,7 +21,7 @@ Name the roles, never the models: which model fills each is configuration, and i
 
 ## The seed stage — design accepted, plan not yet built
 
-**The gate is the design's `status: accepted` with no question open, including 🔒 blocked ones.** Until then the file is a **seed** stamped `stage: SKETCH`, and the designer owes it nothing beyond what surfaced. At the gate the planner takes it over. There is no second cue and no review in between.
+**The gate is the design's `status: accepted` with no question open, including 🔒 blocked ones.** Until then the file is a **seed** stamped `stage: DESIGN` and `status: draft`, and the designer owes it nothing beyond what surfaced. At the gate the planner takes it over. There is no second cue and no review in between.
 
 **What the designer may put in the seed, and nothing else:**
 
@@ -229,7 +229,7 @@ Lands beside the design it serves, same basename plus `-plan`: `docs/design/<top
 
 ### It is seeded during the design (designer)
 
-The file exists from early in the design, not from hand-off. While the design is still being argued it is a **seed** — `stage: SKETCH` in frontmatter, with a dated prose status line saying it was seeded during design and is not a hand-off — and it has exactly one job: hold the implementation material that would otherwise clutter the design doc. Dependency and library notes, schema and signature sketches, migration mechanics, packaging, sequencing below the design's altitude, and searches written as searches.
+The file exists from early in the design, not from hand-off. While the design is still being argued it is a **seed** — `stage: DESIGN` and `status: draft` in frontmatter, with a dated prose status line saying it was seeded during design and is not a hand-off — and it has exactly one job: hold the implementation material that would otherwise clutter the design doc. Dependency and library notes, schema and signature sketches, migration mechanics, packaging, sequencing below the design's altitude, and searches written as searches.
 
 The seed is filled only from what surfaced while arguing the design. [The seed stage](#the-seed-stage--design-accepted-plan-not-yet-built) owns what may go in and what must not.
 
@@ -259,7 +259,7 @@ Keep `stage`, `next`, and actual `depends-on` paths in this file's frontmatter. 
 roadmap in the **same commit** whenever links, sequencing rationale, or remaining scope
 change; do not copy plan state or blockers into a second table. See **`roadmap`** for `vantage-check index` and `--roadmap <path>`.
 
-- **Seeded during the design:** set `stage: SKETCH`, name the design's acceptance as the cue
+- **Seeded during the design:** set `stage: DESIGN` and `status: draft`, name the design's acceptance as the cue
   for completion, and link the design gates. This is not a build hand-off, even if it has a
   priority position.
 - **Completed against the tree (planner):** set the repository's ready stage (default `DECIDED`),
@@ -290,7 +290,7 @@ Follow **`vantage-docs`** for Markdown formatting. Otherwise this genre inverts 
 
 ## Quality checklist
 
-- [ ] Status is honest: `SKETCH` (the seed) until the design is accepted, completed only by the planner, after reading the tree
+- [ ] Status is honest: a seed (`stage: DESIGN`, `status: draft`) until the design is accepted, completed only by the planner, after reading the tree
 - [ ] The seed holds only what the design work surfaced — no map, reuse survey, traps, test design or build order was written before the gate, and nothing was read to fill it
 - [ ] Roles are named, not models: the designer seeded and stopped; the planner completed the plan
 - [ ] No design decision is made here — behavior that could go two ways is an `OQ-N` in the design doc
