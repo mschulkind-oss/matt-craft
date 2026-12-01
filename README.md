@@ -2,7 +2,7 @@
 
 > Matt Schulkind's workflow and documentation skills for AI-assisted engineering.
 
-`matt-craft` is an opinionated suite of 12 workflow and documentation skills for AI-assisted engineering. It structures the way developers and AI coding agents collaborate—moving architectural decisions out of ephemeral, rotting chat windows into a durable, machine-verifiable Markdown document lifecycle.
+`matt-craft` is an opinionated suite of 13 workflow and documentation skills for AI-assisted engineering. It structures the way developers and AI coding agents collaborate—moving architectural decisions out of ephemeral, rotting chat windows into a durable, machine-verifiable Markdown document lifecycle.
 
 ---
 
@@ -17,6 +17,7 @@
 | **[`doc-janitor`](skills/doc-janitor/SKILL.md)** | Use when a repository has a cluttered, drifted, or duplicated set of documents that needs shelf-level cleanup — inventorying files, fixing lying frontmatter status lines, merging or archiving superseded docs with section-by-section absorption checks, and rewriting inbound links. |
 | **[`engineering-principles`](skills/engineering-principles/SKILL.md)** | Use when specifying a system's structure, its failure handling, its verification, or how an operator will observe and correct it. |
 | **[`implementation-plan`](skills/implementation-plan/SKILL.md)** | Use when a settled design needs a concrete, file-by-file build hand-off grounded in the current repository tree. |
+| **[`prose-style`](skills/prose-style/SKILL.md)** | Use when writing or editing any text a human will read, including messages, reports, commit messages, documents, blog drafts, alerts, and handoffs, to keep prose plain, direct, natural, and easy to scan. |
 | **[`research`](skills/research/SKILL.md)** | Use when investigating, evaluating, comparing, or looking into a topic, tool, library, or design space for a project. |
 | **[`roadmap`](skills/roadmap/SKILL.md)** | Use when prioritizing unfinished work with readable ordering reasons while source documents own planning state. |
 | **[`system-doc`](skills/system-doc/SKILL.md)** | Use when documenting how an implemented system works, graduating a shipped design, or re-verifying a system reference. |

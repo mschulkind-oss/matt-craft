@@ -9,4 +9,5 @@ Read the owning skill before writing any engineering document:
 - `roadmap` — unfinished work and sequencing (links source docs).
 - `research` / `brainstorming` / `user-stories` — pre-direction exploration (external questions / comparing options / narrative workflows).
 - `vantage-docs` — Markdown syntax, links, directives, and defined terms for Vantage/GitHub.
+- `prose-style` — plain, direct human-facing prose and long-form drafts.
 - `engineering-principles` — system-wide engineering disciplines (state, tests, observation).
