@@ -66,8 +66,18 @@ contract, the property test or the schema" is a tier-3 argument dressed as a tra
 authoring cost of those artifacts is no longer the constraint — see **`engineering-principles`**,
 `practices-now-mandatory`.
 
-Prefer **one ordered list**. Use sections only when they add navigational value, such as a
+Prefer **one ordered list**. Use sections only when they add navigational value, such as **release milestones** or a
 separate external-wait list; document order is priority order, including across sections.
+
+### Grouping features into release milestones
+
+When planning releases, use `##` milestone headings (for example `## v0.9: Reliable local storage`, `## v1.0: Offline client`) to group features into target releases:
+
+- **Order across milestones:** Put earlier releases first and order entries within each milestone by priority. Document order remains priority order, and Vantage's first-link question order follows it.
+- **Milestone scope line:** Put at most one or two lines under a milestone heading stating the release theme or ship cut-line (what makes that release complete). Do not copy per-item stages, checklists, or question counts into the milestone header.
+- **Keep cut-lines honest:** If an item moves between releases, update its one-clause reason or milestone note to say what changed or what it trades off.
+- **Retire shipped milestones:** Remove a milestone heading and its closed entries once the release ships; git history owns what shipped. Preserve any unfinished follow-up or deferred items in the next active milestone.
+
 Do not recreate a status dashboard with mandatory Actionable / Needs you tables: where Vantage
 runs, its planning page (`g p`, at `/.vantage/planning`) derives *Needs you* and *Not on a roadmap* from these links (*Blocked* from 🔒 markers and `depends-on`), and each planning document's Referenced by line says whether the
 roadmap routes it and how many of its open questions it does not. Put the
@@ -79,7 +89,11 @@ links that actually set priority before background links: their order matters to
 **Reconciled:** 2026-09-29
 
 Prioritize the live data-loss defect, then the shared contract that unblocks both clients.
-This page owns ordering; each linked document owns its next action and stopping conditions.
+This page owns ordering and release grouping; each linked document owns its next action and stopping conditions.
+
+## v0.9: Reliable local storage
+
+Ship data-loss fixes and the shared storage contract before client sync.
 
 1. [Prevent duplicate imports](docs/design/imports-plan.md) — first because retries can
    overwrite a user's edits.
@@ -88,6 +102,8 @@ This page owns ordering; each linked document owns its next action and stopping 
    because changing it after both land doubles the migration work.
 
    Keep the two client efforts behind this choice rather than optimizing each separately.
+
+## v1.0: Offline client
 
 3. [Build the offline client](docs/design/offline-plan.md) — ahead of sync polish because
    local recovery is useful even when the server is unreachable.
@@ -245,8 +261,8 @@ A pasted planning-page request (**Copy agent request**, the same text `vantage-c
    catalog entries to the build queue merely because they exist.
 4. Re-verify blockers and priority reasons. Order useful next efforts by the stated basis,
    without asking the user to sequence already-approved work.
-5. Remove closed work; preserve unfinished implementation, verification, or graduation as
-   work with an owner and a next step. Explicitly rejected proposals keep their reasoning
+5. Remove closed work and shipped milestone headings; preserve unfinished implementation, verification, or graduation as
+   work with an owner and a next step (moving any deferred items to the next active milestone). Explicitly rejected proposals keep their reasoning
    in their owning doc or a Retired Decisions doc, not an active roadmap row.
 6. Check link targets and anchors, question coverage, first-link order, and the plain-Markdown
    acceptance test. Update the reconciliation date only after doing the pass.
