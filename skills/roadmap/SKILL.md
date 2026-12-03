@@ -41,6 +41,8 @@ its links to itself route nothing, so they cannot place those questions in its o
 
 ## The shape — an annotated priority list
 
+**Formatting goal:** keep the entire roadmap (sections, release milestones, items, priority order, and links) consistently machine-parseable by Vantage and standard Markdown parsers using plain `##` headings and ordered lists alone, with no custom markup.
+
 1. **Header:** title, last reconciled date, and a short scope statement.
 2. **Ordering basis:** explain what takes precedence. Default: verified live defects,
    work that unblocks other work, then smaller independent steps. Call something a defect
@@ -77,6 +79,13 @@ When planning releases, use `##` milestone headings (for example `## v0.9: Relia
 - **Milestone scope line:** Put at most one or two lines under a milestone heading stating the release theme or ship cut-line (what makes that release complete). Do not copy per-item stages, checklists, or question counts into the milestone header.
 - **Keep cut-lines honest:** If an item moves between releases, update its one-clause reason or milestone note to say what changed or what it trades off.
 - **Retire shipped milestones:** Remove a milestone heading and its closed entries once the release ships; git history owns what shipped. Preserve any unfinished follow-up or deferred items in the next active milestone.
+
+### What to avoid (keeps the whole roadmap parseable)
+
+- **No `###` or deeper subheadings inside sections or milestones.** Keep sections flat at `##`: Vantage associates each link with the nearest heading above it, so a `###` subheading splits the section or milestone.
+- **No incidental links in the header, preface, or section scope lines.** Parsers extract in-repo links in document order, so a link in an intro paragraph reads as a queued item in that section (or before the first section).
+- **No tables, bare prose, or nested lists for primary items.** Keep every roadmap entry as a top-level ordered list item (`1. [Label](path) ...`), with any supporting context indented beneath it.
+- **No custom markup, HTML wrappers, or inline status tags.** Rely on plain Markdown headings and ordered lists rather than comments, bespoke attributes, or status badges to encode structure.
 
 Do not recreate a status dashboard with mandatory Actionable / Needs you tables: where Vantage
 runs, its planning page (`g p`, at `/.vantage/planning`) derives *Needs you* and *Not on a roadmap* from these links (*Blocked* from 🔒 markers and `depends-on`), and each planning document's Referenced by line says whether the
