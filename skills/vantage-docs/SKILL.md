@@ -137,11 +137,22 @@ Vantage 0.8.0:
 > - **Every reference to a question, a section or a file is a link** — `ref/unlinked-oq`, `ref/unlinked-section`, `ref/unlinked-file`. See below.
 
 ```markdown
-1. 💬 **OQ-9: Does a fixed PR go to the back of the queue on re-entry?**
+1. 💬 **OQ-9: Should a PR sent back for a fix rejoin the review queue at the back?**
 
-   <!-- vantage: question id=OQ-9 leaning="Back of the queue — the fix might interact with what merged while it was out." -->
+   Priya's PR is in review when a reviewer sends it back for a fix; she pushes the
+   fix an hour later, and two other PRs merged while hers was out. Today her PR
+   rejoins at its old position, so the next reviewer reads a diff that no longer
+   matches `main`. Re-checking costs a reviewer a turn, and dropping to the back
+   costs Priya a day.
 
-   _Leaning:_ Back of the queue — the fix might interact with what merged while it was out.
+   - **A — Back of the queue.** Priya waits behind everything opened since. The
+     reviewer always reads the fix against the `main` it will merge into.
+   - **B — Keep its position.** Priya's fix is reviewed within the hour, but the
+     reviewer may be reading it against a `main` that moved.
+
+   <!-- vantage: question id=OQ-9 leaning="A (Back of the queue) — the fix might interact with what merged while it was out." -->
+
+   _Leaning:_ A (Back of the queue) — the fix might interact with what merged while it was out.
 
    **Answer:**
    > _(empty — fill in when decided)_

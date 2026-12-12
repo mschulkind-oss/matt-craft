@@ -15,6 +15,16 @@ The doc serves two readers in sequence: the user *now*, deliberating the design 
 
 The **`design-doc`** skill owns the question scaffold, emoji legend, answering protocol, and compaction. **`vantage-docs`**, *Open Questions & Decision Ledgers*, owns directive syntax and checks; **`roadmap`**, *Vantage integration*, owns planning-tool behavior and routing. With several roadmaps, pass `vantage-check index --roadmap <path>` to choose the one *Needs you* follows; no other section depends on it.
 
+## Pre-handoff checklist
+
+Before handing off any drafted or revised design doc, verify all five items:
+
+1. **Walkthrough + lettered options on every open `💬` question.** Each open question has the 4-beat setup story (who/what they have, what they run, what happens today, why that leaves a choice), lettered indented options (`**A — ...**`, `**B — ...**`) stating what the person sees, and a matching `leaning="A (...) — ..."` in both the `<!-- vantage: question ... -->` directive and `_Leaning:_` ([details](#write-the-question-as-a-walkthrough)). Never ship bare one-line OQs.
+2. **Claim or question titles and honest header.** The title and section headings state concrete claims or questions; frontmatter `status`, stage prose, and **Needs your ruling** match the code and the live questions in the file.
+3. **Pure vs. effectful split and one-writer rules.** Everywhere the design mutates state, name the pure decision separately from the effectful shell and state which single component owns each write ([Completeness](#completeness--altitude-is-not-permission-to-leave-holes)).
+4. **"What done looks like" is explicit.** Acceptance criteria, failure modes, and invariants are concrete enough that an implementer does not have to guess behavior.
+5. **Run `vantage-check index` without `--roadmap` first.** In a Vantage repo, run bare `vantage-check index` before handing off so shadowed root `ROADMAP.md` files, unrouted docs under *Not on a roadmap*, and missing `.vantage.toml` `[planning.stages]` surface immediately (pass `--roadmap <path>` only when intentionally selecting among multiple roadmaps).
+
 ## The three roles — and which one writes what
 
 The split follows what each role is worth paying for. Name the roles, never the models: which model fills each is configuration, and it changes between sessions.
