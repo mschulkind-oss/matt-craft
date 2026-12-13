@@ -1,8 +1,10 @@
 # matt-craft
 
-> Matt Schulkind's workflow and documentation skills for AI-assisted engineering.
+> **Engineer above the code — build for human understanding, and the agents will follow.**
 
-`matt-craft` is an opinionated suite of 13 workflow and documentation skills for AI-assisted engineering. It structures the way developers and AI coding agents collaborate—moving architectural decisions out of ephemeral, rotting chat windows into a durable, machine-verifiable Markdown document lifecycle.
+`matt-craft` is an opinionated toolkit of workflow, documentation, and engineering-craft skills for experienced engineers working with AI coding agents. Instead of capping yourself to line-by-line diff review, `matt-craft` helps you steer systems through durable architecture docs, explicit decisions, truthful runtime visibility, and mechanical verification.
+
+Read the **[Charter](docs/charter.md)** for the full thesis, the four pillars (legible intent, legible reality, agent-first stacks, and decision boundaries), and what stays out of scope.
 
 ---
 
