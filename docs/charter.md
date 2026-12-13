@@ -63,7 +63,7 @@ Choose languages, libraries, linters, and local dev loops for **agent reliabilit
 
 - **Strict, fast feedback:** Compiled languages with strong type systems, race detectors, and zero-ceremony formatting (such as Go and Rust where they fit), paired with strict linters and fast targeted test suites.
 - **Live-reloading dev loops:** Single-command local dev workflows (such as `just dev` with live reload) so visual, web, and service feedback is immediate for both the human and the agent.
-- **Opinionated, dated defaults:** Curated stack and library recommendations with one-line rationales and explicit review dates so agents do not drift into inconsistent dependencies across projects.
+- **Worked examples, not prescriptions:** Curated stack, library, and toolchain picks (for example, specific Go or Rust libraries and live-reload setups) with one-line rationales and review dates — offered as concrete reference examples of the principles, not a mandated stack.
 
 ### 4. Judgment & Decision Boundaries *(partly shipped; active growth area)*
 
