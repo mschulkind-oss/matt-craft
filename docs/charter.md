@@ -15,18 +15,19 @@ vantage:
 
 `matt-craft` is an opinionated toolkit for engineers working with coding agents at the level of **architecture, invariants, test strategy, and runtime behavior** rather than line-by-line source editing.
 
-Two engineers using the same models and agent tools often get very different results. The difference is still the engineer's judgment — framing the problem, choosing trade-offs, defining what must hold, and knowing what to observe when the system runs. `matt-craft` collects skills, principles, and worked examples that channel that judgment into durable documents, mechanical checks, and clear runtime visibility.
+Coding agents are a force multiplier: what comes out scales directly with the clarity of what goes in. Clear problem framing, explicit trade-offs, testable invariants, and honest feedback loops turn an agent into real leverage; vague intent produces vague software faster. `matt-craft` collects skills, principles, and worked examples that help engineers supply that clarity through durable documents, mechanical verification, and clear runtime visibility.
 
 ---
 
 ## The Working Model
 
-When an engineer stops reading every line of generated code, human attention shifts to two concrete surfaces:
+When an engineer stops reading every line of generated code, human attention shifts to three parts of a closed loop:
 
-1. **Written design and decisions** — what the system is supposed to do, which trade-offs were chosen, and which questions are still open.
-2. **Observable runtime behavior** — what the running system is actually doing, where it is slow or failing, and whether its checks are telling the truth.
+1. **Written design and decisions** — what the system is supposed to do, which trade-offs were chosen, and which questions are still open, stated at the right level of specificity for each stage.
+2. **Closed-loop validation** — fast, mechanical ways for the agent to check its own work (compilers, schemas, linters, consumer-interface tests, and verification gates) informed by the repo's docs and principles, so it can iterate around the loop and catch drift before a human steps in.
+3. **Observable runtime behavior** — what the running system is actually doing, where it is slow or failing, and whether its checks are telling the truth.
 
-The implementation details sit behind compilers, linters, schemas, and tests that catch drift mechanically, so the human stays in tight control of the system without needing to open source files for every change.
+The loop is the point: every skill in `matt-craft` supplies the right level of specificity at its stage — enough structure for an agent to validate its work and go around the loop cleanly, while keeping the human in control without needing to open source files for every change.
 
 ---
 
