@@ -39,9 +39,9 @@ The loop is the point: every skill in `matt-craft` supplies the right level of s
 
 Keep architectural thinking durable, reviewable, and aligned with the system as it evolves instead of letting decisions rot in chat history.
 
-- **Structured document lifecycle:** Moving cleanly from exploration and architectural decisions (with explicit open questions and decision ledgers) through grounded build plans, cross-design prioritization, and evergreen system references.
+- **Natural structure, like Markdown:** The document lifecycle moves from exploration and architectural decisions (with explicit open questions and decision ledgers) through grounded build plans, prioritization, and evergreen system references. Like Markdown itself, it has enough structure to be checked mechanically and followed reliably by agents, while still reading like the plain documents an engineer would write for another person anyway.
 - **Data lives where it belongs:** Tracked repository documents belong to the repository and its readers, not to optional orchestrators or issue trackers around it — external tools keep their own IDs, queues, and markers in their own stores rather than leaking them into tracked Markdown.
-- **Preventing drift without over-rigidity:** Freshness checks, shelf hygiene, and recovery workflows that keep documents honest as the system changes, without turning documentation into bureaucracy.
+- **Keeping documents current:** Freshness checks, shelf hygiene, and recovery workflows that catch stale docs and realign them as the system evolves.
 - **Plain, scannable prose:** Writing that a human can review quickly and an agent can read without ambiguity.
 - **Sharp test:** Can a human — or a cold model — reason about the system's architecture and invariants without reading source code, and trust that the documents have not drifted from reality?
 
@@ -49,7 +49,7 @@ Keep architectural thinking durable, reviewable, and aligned with the system as 
 
 Working without reading source code requires deeper, cleaner visibility into running systems than teams usually had time to build by hand. Because agents make building observability surfaces cheap, rich low-noise telemetry becomes ordinary work rather than a luxury.
 
-- **Ship the window with the mechanism:** Every behavior that can stall, queue, retry, cache, or refuse ships alongside the inspection surface that shows it working and failing.
+- **Surfaces that match the mental model:** Keep the architecture simple enough to hold in your head, and ship every mechanism that can stall, queue, retry, cache, or refuse alongside an inspection surface that speaks in those same concepts — so what you see at runtime maps directly back onto how you understand the system.
 - **Rich, low-noise signal:** Structured logs, performance telemetry and on-alarm deep probes, parallel or interleaved event timelines, live dashboards, and dev/admin inspection commands (`status`, `doctor`, `explain`) — as much real data as helps an operator diagnose behavior, without burying them in noise.
 - **Truthful observable state:** Never collapse "not observed" into "healthy" or let a green badge outlive its evidence.
 - **Human-operable automation and consumer-level tests:** Agents operate through the same documented interfaces a human can inspect and repair, and tests exercise real boundaries rather than internal mocks.
