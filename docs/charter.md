@@ -1,7 +1,7 @@
 ---
 title: "matt-craft Charter"
-status: draft
-stage: DESIGN
+status: accepted
+stage: CURRENT
 updated: 2026-12-13
 tags: [charter, philosophy, architecture, observability, skills]
 summary: "Defines matt-craft's scope, working model, four areas of focus, and boundaries: an opinionated toolkit for engineers who steer agent-assisted software through design, invariants, mechanical verification, and runtime visibility."

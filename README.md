@@ -1,10 +1,19 @@
 # matt-craft
 
-> **Engineer above the code — build for human understanding, and the agents will follow.**
+> **Build for human understanding, and the agents will follow.**
 
-`matt-craft` is an opinionated toolkit of workflow, documentation, and engineering-craft skills for experienced engineers working with AI coding agents. Instead of capping yourself to line-by-line diff review, `matt-craft` helps you steer systems through durable architecture docs, explicit decisions, truthful runtime visibility, and mechanical verification.
+`matt-craft` is an opinionated toolkit of workflow, documentation, and engineering-craft skills for working with coding agents at the level of **architecture, invariants, test strategy, and runtime behavior** rather than line-by-line source editing.
 
-Read the **[Charter](docs/charter.md)** for the full thesis, the four pillars (legible intent, legible reality, agent-first stacks, and decision boundaries), and what stays out of scope.
+Coding agents are a force multiplier: what comes out scales directly with the clarity of what goes in. `matt-craft` is built around a **three-part closed loop** — **written design and decisions**, **closed-loop mechanical validation**, and **observable runtime behavior** — so every stage supplies the right level of specificity for an agent to check its own work while keeping the human in clear control.
+
+### Four Areas of Focus
+
+- **Design & Decisions** — A document lifecycle with Markdown's middle ground: structured enough for mechanical checks and agents, yet reading like plain documents engineers write for each other anyway, kept current and free of external tool leakage.
+- **Runtime Visibility** — Rich, low-noise inspection surfaces (structured logs, telemetry, deep probes, timelines, truthful state) that speak in the same concepts as your mental model.
+- **Agent-Friendly Stacks & Feedback Loops** — Worked examples (not prescriptions) of languages, linters, and live-reloading dev loops chosen for fast mechanical verification.
+- **Decision Boundaries & Verification** — Mechanical enforcement over prose reminders, clear authority boundaries (mechanical vs. delegated vs. owner-only), independent verification, and two-loop structural improvement.
+
+Read the **[Charter](docs/charter.md)** for the full working model and what stays out of scope (companion tools like [Vantage](https://github.com/mschulkind-oss/vantage), [Goldfish](https://github.com/mschulkind-oss/goldfish), [yolo-jail](https://github.com/mschulkind-oss/yolo-jail), [tillr](https://github.com/mschulkind-oss/tillr), and [Flapboard](https://github.com/mschulkind-oss/flapboard)).
 
 ---
 
