@@ -27,7 +27,7 @@ When an engineer stops reading every line of generated code, human attention shi
 2. **Closed-loop validation** — fast, mechanical ways for the agent to check its own work (compilers, schemas, linters, consumer-interface tests, and verification gates) informed by the repo's docs and principles, so it can iterate around the loop and catch drift before a human steps in.
 3. **Observable runtime behavior** — what the running system is actually doing, where it is slow or failing, and whether its checks are telling the truth.
 
-The loop is the point: every skill in `matt-craft` supplies the right level of specificity at its stage — enough structure for an agent to validate its work and go around the loop cleanly, while keeping the human in control without needing to open source files for every change.
+The loop is the point: every skill in `matt-craft` supplies the right level of specificity at its stage — enough structure for an agent to validate its work and go around the loop cleanly, while keeping the human in control without needing to read source code for every change.
 
 ---
 
