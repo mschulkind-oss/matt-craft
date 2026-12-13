@@ -40,6 +40,7 @@ The loop is the point: every skill in `matt-craft` supplies the right level of s
 Keep architectural thinking durable, reviewable, and aligned with the system as it evolves instead of letting decisions rot in chat history.
 
 - **Structured document lifecycle:** Moving cleanly from exploration and architectural decisions (with explicit open questions and decision ledgers) through grounded build plans, cross-design prioritization, and evergreen system references.
+- **Data lives where it belongs:** Tracked repository documents belong to the repository and its readers, not to optional orchestrators or issue trackers around it — external tools keep their own IDs, queues, and markers in their own stores rather than leaking them into tracked Markdown.
 - **Preventing drift without over-rigidity:** Freshness checks, shelf hygiene, and recovery workflows that keep documents honest as the system changes, without turning documentation into bureaucracy.
 - **Plain, scannable prose:** Writing that a human can review quickly and an agent can read without ambiguity.
 - **Sharp test:** Can a human — or a cold model — reason about the system's architecture and invariants without reading source code, and trust that the documents have not drifted from reality?
