@@ -46,12 +46,15 @@ library exists to prevent.
 | [`tests-use-consumer-interfaces`](references/tests-use-consumer-interfaces.md) | Tests drive the boundary real callers use, not a private seam invented for the test. |
 | [`pure-planning-separate-effects`](references/pure-planning-separate-effects.md) | Compute an inspectable plan; execute it at one explicit effectful boundary. |
 | [`scoped-autonomy`](references/scoped-autonomy.md) | Authority is explicit, dated, and bounded. An unanswered question parks the work; silence is never a default. |
+| [`authority-not-approval`](references/authority-not-approval.md) | Classify operations as mechanical, delegated, or owner-only; ask real questions rather than "please run X"; no actor judges its own work. |
+| [`runtime-evidence-is-human-reviewable`](references/runtime-evidence-is-human-reviewable.md) | Instrument running systems with structured, causally linked, low-noise evidence so operators diagnose behavior and performance without reading source. |
 
 ## Tier 3 — feedback and economics
 
 | Card | The rule in one line |
 | :--- | :--- |
 | [`three-step-operator-loop`](references/three-step-operator-loop.md) | See what the agent is doing, hold the goal, correct early enough that drift never compounds. |
+| [`two-loop-improvement`](references/two-loop-improvement.md) | Separate instance loops that fix today's item from meta-loops that inspect recurring failure shapes and eliminate the bug class structurally. |
 | [`practices-now-mandatory`](references/practices-now-mandatory.md) | Authoring labor is now cheap enough that strict contracts and invariant tests are affordable — and agent drift makes mechanical verification more necessary, not less. |
 
 ## Specified by sibling skills — pointers, not cards
@@ -75,7 +78,6 @@ listed so that "is this covered?" has an answer that is not a guess.
 | A model includes its rules | Contracts carry their invariants and validation, not just their fields; derived representations are checked against the source. |
 | Opt-in, composable capability | Zero ambient capability; permissions and tools composed per consumer. |
 | Intent and executable scenarios stay connected | A scenario description and its executable setup are derived from one another, so neither drifts. |
-| Runtime evidence is human-reviewable | Traces are inspectable and causally linked; a narrative never invents a fact. |
 | Missing measurements are not zero | Absent data stays absent; failed work is not throughput. |
 | Tests own their effects | A test that spawns processes or writes state allocates, isolates, and cleans up its own. |
 | Validate before mutation | Preconditions are checked before the first irreversible effect. |
