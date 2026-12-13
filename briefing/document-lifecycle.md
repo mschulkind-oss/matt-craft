@@ -11,3 +11,4 @@ Read the owning skill before writing any engineering document:
 - `vantage-docs` — Markdown syntax, links, directives, and defined terms for Vantage/GitHub.
 - `prose-style` — plain, direct human-facing prose and long-form drafts.
 - `engineering-principles` — system-wide engineering disciplines (state, tests, observation).
+- `agent-friendly-stacks` — worked examples of stacks, linters, live reload, and test loops.

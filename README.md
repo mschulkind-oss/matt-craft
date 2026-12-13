@@ -21,6 +21,7 @@ Read the **[Charter](docs/charter.md)** for the full working model and what stay
 
 | Skill | Trigger / Description |
 | :--- | :--- |
+| **[`agent-friendly-stacks`](skills/agent-friendly-stacks/SKILL.md)** | Use when choosing a language stack, setting up a local dev or live-reload loop, or picking linters and verification techniques (TDD, race detection, property testing, fuzzing, mutation testing) for a project built with coding agents. |
 | **[`architecture-realignment`](skills/architecture-realignment/SKILL.md)** | Use when recovering a codebase or design from agentic divergence, realigning a drifted architecture across sessions, documents, and code, adopting a legacy codebase not born under matt-craft, or establishing a document-first target architecture when a system was built without a design doc. |
 | **[`brainstorming`](skills/brainstorming/SKILL.md)** | Use when exploring, comparing, or ranking candidate ideas before choosing an architectural direction. |
 | **[`design-doc`](skills/design-doc/SKILL.md)** | Use when designing or revising a feature, system, or architecture that requires settled decisions and explicit Open Questions. |
