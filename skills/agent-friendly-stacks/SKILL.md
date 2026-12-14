@@ -1,11 +1,11 @@
 ---
 name: agent-friendly-stacks
-description: Use when choosing a language stack, setting up a local dev or live-reload loop, or picking linters and verification techniques (TDD, race detection, property testing, fuzzing, mutation testing) for a project built with coding agents.
+description: Use when choosing a language stack, setting up a local dev or test loop, diagnosing slow or hanging tests, or picking linters and verification techniques (TDD, race detection, property testing, fuzzing, mutation testing) for a project built with coding agents.
 ---
 
 # Agent-Friendly Stacks & Feedback Loops
 
-**Last reviewed:** 2026-12-13
+**Last reviewed:** 2026-12-14
 
 > [!NOTE]
 > **Worked examples, not prescriptions.** Every tool, library, and language below is a concrete
@@ -59,6 +59,17 @@ the domain warrants them:
 
 Run fast targeted tests and `-race` during development; run heavier fuzzing or mutation suites on
 critical parsers, state machines, and gates.
+
+### Measure tests instead of rerunning and hoping
+
+When setting up tests, include lightweight timing and result logging in the normal test command.
+When debugging slow, hanging, or inconsistent tests, inspect that evidence and progressively
+enable diagnostics that answer a specific question. A repeat run should test a hypothesis or
+measure a change; a green rerun does not erase a failure.
+
+See [test timing and tiers](references/test-timing-and-tiers.md) for worked runner commands,
+bounded local history, comparable measurements, and suggested fast/standard/slow test groups.
+These are recommendations, not mandatory budgets, reporting lists, or a shared metrics service.
 
 ---
 
