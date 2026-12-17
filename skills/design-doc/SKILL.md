@@ -770,6 +770,7 @@ rung that is achievable. A ledger row whose fix is "remember to" is a tier-3 row
 
 5. **Frontmatter Status Verification:**
    - `status: accepted` is load-bearing. Before stamping `status: accepted`, verify mechanically that zero unanswered questions remain, including 🔒 blocked ones.
+   - **Never copy `planning-actions: none` onto an unbuilt `DECIDED` design doc** unless you are intentionally opting it out of `tillr item sync --roadmap` and Vantage's *Ready to build* list. Copying `planning-actions: none` from a reference or template doc silently suppresses both.
 
 ---
 
@@ -849,7 +850,7 @@ Follow the **`vantage-docs`** style guide for core Markdown formatting (YAML fro
 - [ ] `stage` holds one word from [the owed vocabulary](#status--the-word-names-what-is-owed) or the repository's vocabulary; prose carries its required stamp and evidence, not a duplicated lifecycle word; checked against the tree
 - [ ] A `stage: BUILT` claim carries `MEASURED:` or `UNMEASURED:`, and says which honestly
 - [ ] **Needs your ruling** names exactly the live `💬` ids, or **None** with none live
-- [ ] Frontmatter `status:` is one of Vantage's four and answers the other question; `accepted` verified to have zero unanswered questions, including blocked ones
+- [ ] Frontmatter `status:` is one of Vantage's four and answers the other question; `accepted` verified to have zero unanswered questions, including blocked ones, and `planning-actions: none` is not copied onto an unbuilt `DECIDED` doc unless intentionally opting out of `tillr item sync` and Vantage *Ready to build*
 - [ ] `BUILT` with no question left in question form was named as a graduation candidate, not left to a later review
 - [ ] Altitude holds: components/algorithms/invariants, and no per-file edit plans; that material is in the companion seed
 - [ ] The plan's ownership is stated: the designer seeds it and never completes it, and the planner completes it only once `status: accepted` with no question open
