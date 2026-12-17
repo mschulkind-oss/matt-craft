@@ -44,11 +44,14 @@ its links to itself route nothing, so they cannot place those questions in its o
 **Formatting goal:** keep the entire roadmap (sections, release milestones, items, priority order, and links) consistently machine-parseable by Vantage and standard Markdown parsers using plain `##` headings and ordered lists alone, with no custom markup.
 
 1. **Header:** title, last reconciled date, and a short scope statement.
-2. **Ordering basis:** explain what takes precedence. Default: verified live defects,
+2. **Ordering basis:** explain what takes precedence in a short, linkless preface (never a `## Ordering basis` heading). Default: verified live defects,
    work that unblocks other work, then smaller independent steps. Call something a defect
    only after finding it in the tree; link the evidence, not an earlier roadmap claim.
 3. **Ordered entries:** a descriptive link identifying the work or decision, plus a
-   one-clause reason for its place. A filename alone is not a useful label.
+   one-clause reason for its place. A filename alone is not a useful label. Put the primary
+   planning link first when a list item also links a companion plan or open-question anchor;
+   Vantage groups links in the same top-level list item into one Overview row while preserving
+   first-link question routing.
 4. **Optional context beneath an entry:** one short paragraph or a few bullets holding
    only roadmap-owned material — why these efforts are sequenced together, what is being
    traded off, or an external unblock condition with no other home. Move detailed thinking
@@ -70,6 +73,10 @@ authoring cost of those artifacts is no longer the constraint — see **`enginee
 
 Prefer **one ordered list**. Use sections only when they add navigational value, such as **release milestones** or a
 separate external-wait list; document order is priority order, including across sections.
+For non-active or excluded sections, use the shared plain-English headings (`Icebox`, `Exploration`,
+`Parked…`, `Waiting on…`, `External waits` for parked/waiting; `Boundaries`, `Reference`,
+`What this page does not cover`, `What this file does not cover` for excluded) so tools can
+collapse or filter them without custom markup.
 
 ### Grouping features into release milestones
 
@@ -82,7 +89,7 @@ When planning releases, use `##` milestone headings (for example `## v0.9: Relia
 
 ### What to avoid (keeps the whole roadmap parseable)
 
-- **No `###` or deeper subheadings inside sections or milestones.** Keep sections flat at `##`: Vantage associates each link with the nearest heading above it, so a `###` subheading splits the section or milestone.
+- **Prefer flat `##` milestones; never use `### Shipped...` blocks.** Keep sections flat at `##` where possible (retire shipped work to git history). When a large milestone uses `###` sub-groups (for example `### v0.23a`), Vantage renders them as sub-groups inside the `##` Overview card while keeping `Questions` filtering at `##`.
 - **No incidental links in the header, preface, or section scope lines.** Parsers extract in-repo links in document order, so a link in an intro paragraph reads as a queued item in that section (or before the first section).
 - **No tables, bare prose, or nested lists for primary items.** Keep every roadmap entry as a top-level ordered list item (`1. [Label](path) ...`), with any supporting context indented beneath it.
 - **No custom markup, HTML wrappers, or inline status tags.** Rely on plain Markdown headings and ordered lists rather than comments, bespoke attributes, or status badges to encode structure.
