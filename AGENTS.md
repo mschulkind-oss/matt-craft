@@ -1,10 +1,9 @@
 # matt-craft — Agent Instructions
 
-This repository contains Matt Schulkind's public suite of workflow and
-documentation skills for AI-assisted engineering (`architecture-realignment`,
-`brainstorming`, `design-doc`, `doc-constellation`, `doc-janitor`,
-`engineering-principles`, `implementation-plan`, `research`, `roadmap`,
-`system-doc`, `user-stories`, `vantage-docs`). It also ships a briefing,
+Docs: [charter](docs/charter.md), [operating principles](docs/operating-principles.md), [roadmap](docs/roadmap.md), [glossary](docs/glossary.md).
+
+This repository contains the public suite of workflow and documentation skills
+for AI-assisted engineering under [`skills/`](skills/). It also ships a briefing,
 [`briefing/document-lifecycle.md`](briefing/document-lifecycle.md), that names each
 skill by the situation that calls for it; [`tests/briefing.test.sh`](tests/briefing.test.sh) fails when a
 skill is not named, so keep the two in step.

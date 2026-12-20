@@ -69,8 +69,11 @@ enable diagnostics that answer a specific question. A repeat run should test a h
 measure a change; a green rerun does not erase a failure.
 
 See [test timing and tiers](references/test-timing-and-tiers.md) for worked runner commands,
-bounded local history, comparable measurements, and suggested fast/standard/slow test groups.
-These are recommendations, not mandatory budgets, reporting lists, or a shared metrics service.
+bounded local history, comparable measurements, two-plane enforcement (blocking structural
+anti-patterns while keeping wall/CPU budgets as rolling-window drift signals without
+killing diagnostic runs mid-flight), CI duration trend mining, and suggested
+fast/standard/slow test groups. These are recommendations, not mandatory budgets, reporting
+lists, or a shared metrics service.
 
 ---
 

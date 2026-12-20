@@ -13,7 +13,7 @@ vantage:
 
 > **Build for human understanding, and the agents will follow.**
 
-`matt-craft` is an opinionated toolkit for engineers working with coding agents at the level of **architecture, invariants, test strategy, and runtime behavior** rather than line-by-line source editing.
+`matt-craft` is an opinionated toolkit for engineers and teams working with coding agents at the level of **architecture, invariants, test strategy, and runtime behavior** rather than line-by-line source editing.
 
 Coding agents are a force multiplier: what comes out scales directly with the clarity of what goes in. Clear problem framing, explicit trade-offs, testable invariants, and honest feedback loops turn an agent into real leverage; vague intent produces vague software faster. `matt-craft` collects skills, principles, and worked examples that help engineers supply that clarity through durable documents, mechanical verification, and clear runtime visibility.
 
@@ -73,19 +73,25 @@ Encode engineering taste, failure handling, and decision authority once so the h
 
 ---
 
+## Stateless Repository
+
+`matt-craft` ships plain Git-tracked Markdown skills, briefings, and verification tests with no runtime store, daemon, or target-repository sidecars. Copies installed by agent harnesses or pack managers are purely derived.
+
+---
+
 ## What Stays Out of `matt-craft`
 
-A charter is only useful if it says no. `matt-craft` owns **the craft of steering software at the design, invariant, and runtime-visibility level** — skills, principles, workflows, and worked examples. It does **not** own runtime enforcement or execution infrastructure:
+A charter is only useful if it says no. `matt-craft` owns **the craft of steering software at the design, invariant, and runtime-visibility level** — skills, principles, workflows, and worked examples. It does **not** own runtime enforcement, execution infrastructure, or a personal software directory. Each neighboring need below works with mainstream tools as well as companion tools by the same author:
 
-| Concern | Belongs here? | Where it belongs |
+| Concern | Belongs here? | Where it belongs (examples) |
 | :--- | :--- | :--- |
 | Document lifecycle, prose style, mental models | **Yes** | `matt-craft` |
 | Engineering principles, visibility patterns, worked stack examples | **Yes** | `matt-craft` |
-| Interactive Markdown rendering and review UI | No | A document viewer such as [Vantage](https://github.com/mschulkind-oss/vantage) |
-| CLI contract design, `--help`, exit codes, JSON schemas | No | A CLI design spec and checker such as [Goldfish](https://github.com/mschulkind-oss/goldfish) |
-| Agent sandboxing, mounts, live skill/binary delivery | No | A confinement runtime such as [yolo-jail](https://github.com/mschulkind-oss/yolo-jail) |
-| Autonomous task queues, worktrees, gates, and landing loops | No | An execution orchestrator such as [tillr](https://github.com/mschulkind-oss/tillr) |
-| Cross-agent messaging, ticket routing, and external trust gates | No | A coordination tool such as [Flapboard](https://github.com/mschulkind-oss/flapboard) |
+| Interactive Markdown rendering and review UI | No | Document viewers such as GitHub, VS Code, or companion tool [Vantage](https://github.com/mschulkind-oss/vantage) |
+| CLI contract design, `--help`, exit codes, JSON schemas | No | CLI contract checkers such as companion tool [Goldfish](https://github.com/mschulkind-oss/goldfish) |
+| Agent sandboxing, mounts, live skill/binary delivery | No | Confinement runtimes such as Dev Containers, Docker/Podman, or companion tool [yolo-jail](https://github.com/mschulkind-oss/yolo-jail) |
+| Autonomous work-item queues, isolated runs, gates, and steering loops | No | Execution orchestrators such as CI runners or companion tool [tillr](https://github.com/mschulkind-oss/tillr) |
+| Cross-boundary ticket routing, dependency DAGs, and external trust gates | No | Coordination and issue trackers such as GitHub Issues, Linear, or companion tool [Flapboard](https://github.com/mschulkind-oss/flapboard) |
 | Personal credentials, private notes, or org-specific release bindings | No | Private user or organization config |
 
 ---

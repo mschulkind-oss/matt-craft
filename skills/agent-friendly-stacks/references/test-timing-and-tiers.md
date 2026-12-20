@@ -149,3 +149,10 @@ Projects may warn or enforce selected budgets once measurements justify them. Th
 portfolio-wide hard failure threshold, automatic source rewrite to skip slow tests, or required
 list of slow tests in every commit or pull request. Surface timing findings when they explain the
 problem or the change. Give agents accessible reports and diagnostic tools, then use judgment.
+
+## Wall-time budgets, two-plane enforcement, and CI trends
+
+1. **Two-plane budget discipline:** Block pre-merge only on deterministic structural anti-patterns (arbitrary sleeps, redundant per-test binary builds, missing parallelism). Treat wall-time and CPU budgets as rolling-window drift signals — and avoid tight mid-run hard timeouts that kill a test run before it finishes recording diagnostic timing data. Let the run complete, save its timing report, and flag or fail post-run when it exceeds a threshold or regresses over a rolling window.
+2. **Wall time alongside CPU time:** Record process CPU time (`user+sys` via `time`, `getrusage`, or cgroup counters) alongside elapsed wall time so host contention does not masquerade as slow code and waits or I/O do not masquerade as CPU burn.
+3. **No-cheating optimization rule:** Measure 3× before and after with a warm build cache and bypassed test cache (such as `-count=1`). Never "optimize" verification cost by dropping race detection, shrinking coverage, or skipping build-variant checks.
+4. **Mine CI duration trends:** Use main-branch CI job and step durations (`completed_at - started_at`, excluding runner queue wait) as a cleaner longitudinal baseline than noisy developer laptops, tracking rolling p50 and p95 across commits to catch gradual suite bloat early.
