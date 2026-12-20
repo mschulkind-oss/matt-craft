@@ -48,6 +48,13 @@ library exists to prevent.
 | [`scoped-autonomy`](references/scoped-autonomy.md) | Authority is explicit, dated, and bounded. An unanswered question parks the work; silence is never a default. |
 | [`authority-not-approval`](references/authority-not-approval.md) | Classify operations as mechanical, delegated, or owner-only; ask real questions rather than "please run X"; no actor judges its own work. |
 | [`runtime-evidence-is-human-reviewable`](references/runtime-evidence-is-human-reviewable.md) | Instrument running systems with structured, causally linked, low-noise evidence so operators diagnose behavior and performance without reading source. |
+| [`happy-path-principle`](references/happy-path-principle.md) | Never dead-end a user: every failure, refusal, empty state, and success names the concrete next step. |
+| [`plain-language-output`](references/plain-language-output.md) | Write reader-facing messages, errors, and guides in the reader's terms, in plain sentences, naming what to do next. |
+| [`gate-placement`](references/gate-placement.md) | Put confirmation and scope gates only where authority changes hands; delete theatre and guard the real boundary. |
+| [`extension-point-design`](references/extension-point-design.md) | Design public extension seams when building the first instance so external authors do not invent permanent workarounds. |
+| [`fill-the-matrix`](references/fill-the-matrix.md) | Support one blessed path per cell of the support matrix rather than enumerating co-equal tools. |
+| [`typed-references-not-strings`](references/typed-references-not-strings.md) | Validate cross-component references as typed values and fail closed at the first decidable, actionable gate. |
+| [`prose-plus-mechanical-enforcement`](references/prose-plus-mechanical-enforcement.md) | Pair flexible prose judgment with non-bypassable mechanical checkpoints across harnesses and CLI gates. |
 
 ## Tier 3 — feedback and economics
 
@@ -75,7 +82,7 @@ listed so that "is this covered?" has an answer that is not a guess.
 
 | Deferred principle | Covers |
 | :--- | :--- |
-| A model includes its rules | Contracts carry their invariants and validation, not just their fields; derived representations are checked against the source. |
+| A model includes its rules | Contracts carry their invariants and validation, not just their fields; derived representations are checked against the source (reference validation is now covered by `typed-references-not-strings`). |
 | Opt-in, composable capability | Zero ambient capability; permissions and tools composed per consumer. |
 | Intent and executable scenarios stay connected | A scenario description and its executable setup are derived from one another, so neither drifts. |
 | Missing measurements are not zero | Absent data stays absent; failed work is not throughput. |

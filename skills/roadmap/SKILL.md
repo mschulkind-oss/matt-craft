@@ -9,8 +9,8 @@ A roadmap owns **priority and the reasons for that order**. Source documents own
 state, next action, dependencies, decisions, and evidence. Write each fact once, where it
 belongs; the roadmap links to it rather than maintaining a second planning database.
 
-Default location: **`roadmap.md`** at the project root, unless the repo has an established one.
-A project may keep multiple roadmaps by area or team. Reconcile the one being worked on;
+Default location: **`docs/roadmap.md`** as the canonical primary roadmap (existing root `roadmap.md` files remain readable during migration).
+A project may keep multiple roadmaps by area or subsystem (for example `docs/roadmaps/<area>.md` or `docs/<area>/roadmap.md`), linked from `docs/roadmap.md`. Reconcile the one being worked on;
 new committed work needs a link from at least one existing roadmap. Do not create one as
 a side effect of an unrelated doc task. See *Vantage integration* for discovery and pinning.
 
