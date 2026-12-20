@@ -56,6 +56,7 @@ the domain warrants them:
 | **Property-based testing** | Edge cases and broken invariants across generated inputs instead of hand-picked examples. | [`rapid`](https://pkg.go.dev/pgregory.net/rapid) (Go), [`proptest`](https://docs.rs/proptest) (Rust), [`hypothesis`](https://hypothesis.readthedocs.io) (Python) |
 | **Fuzzing** | Crashes, panics, and parser/decoder bugs on malformed inputs. | Built-in `go test -fuzz`, [`cargo-fuzz`](https://github.com/rust-fuzz/cargo-fuzz) (Rust) |
 | **Mutation testing** | Weak assertions and tests that pass even when production logic is subtly broken. | [`cargo-mutants`](https://mutants.rs) (Rust), [`go-mutesting`](https://github.com/avito-tech/go-mutesting) (Go), [`mutmut`](https://mutmut.readthedocs.io) (Python) |
+| **Real browser E2E** | Broken layouts, client-side state bugs, and DOM/network regressions in web UIs. | [`playwright`](https://playwright.dev) (`playwright.config.*` + `*.spec.ts`) |
 
 Run fast targeted tests and `-race` during development; run heavier fuzzing or mutation suites on
 critical parsers, state machines, and gates.
