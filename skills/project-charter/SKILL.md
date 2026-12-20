@@ -26,6 +26,13 @@ Docs: [charter](docs/charter.md), [operating principles](docs/operating-principl
 
 A repository's `docs/charter.md` and an orchestrator's pluggable workflow charter (for example, a `git-landing` or triage execution definition) describe the same concept at two altitudes: the project charter states what the system is and how it should evolve; a workflow charter is the executable slice that turns those boundaries into queues, gates, and completion rules. Keep them aligned rather than inventing separate vocabularies.
 
+### Naming Adjacent Tools ("What Stays Out")
+
+- **Keep thesis, working model, and numbered non-goals standalone:** Write them in generic, tool-agnostic terms so the project makes complete sense to someone using it solo or with different neighbors. Avoid weaving sibling tool names into numbered non-goals.
+- **List only adjacent neighbors with real scope tension:** In the `"What Stays Out"` table, include only neighboring layers or tools where scope could actually bleed. Do not clone a full portfolio or suite inventory into every repository's charter.
+- **Lead with the generic role, then cite concrete examples (`such as <Tool>`):** State the boundary by category first, and link public sibling tools as illustrative examples (never name private repositories in a public charter).
+- **Define seams by center of gravity, allowing standalone overlap:** When tools are optional and independently useful, acknowledge that they can touch at the edges when used solo, while staying in their own center of gravity when paired.
+
 ### Operating Principles: Two Valid Shapes
 
 1. **Adopted general principles (never duplicate full prose):** List only the general principles from `engineering-principles` that actively govern this repository in a compact table carrying the **1-sentence rule + sharp test inline** alongside a link to the canonical card. External contributors and cold agents get actionable rules without fetching external docs, while the full doctrine stays single-source.
@@ -47,7 +54,7 @@ Read `README.md`, `AGENTS.md`, any existing proto-charters (`VISION.md`, `motiva
 
 Ask open-ended questions first, one at a time, building on the maintainer's answers and your recon findings. Never invent intent silently from code. Cover:
 - **Core value & audience:** Why this exists, who it serves, and what success looks like.
-- **Non-goals & neighbor boundaries:** What this project explicitly refuses to own, and which adjacent tool or layer owns each neighboring concern.
+- **Non-goals & neighbor boundaries:** What this project explicitly refuses to own, and the center-of-gravity seams with adjacent tools or layers where scope could bleed (allowing overlap when each runs standalone, and framing `"What Stays Out"` rows as `generic role (such as <Tool>)` rather than cloning a full suite org chart).
 - **State, storage & ephemerality:** What state is canonical on disk or remote, what is ephemeral/rebuildable, and what stays local vs. shared.
 - **Trade-off tie-breakers & standing rulings:** When two valid engineering goals conflict (for example, throughput vs. latency, strictness vs. ergonomics), which wins—and what enforces that ruling today.
 
