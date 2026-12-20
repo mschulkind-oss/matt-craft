@@ -1,13 +1,13 @@
 ---
 name: project-charter
-description: Use when authoring, revising, or auditing a repository's project spine (docs/charter.md, docs/operating-principles.md, docs/roadmap.md, docs/glossary.md) through structured intent elicitation.
+description: Use when authoring, revising, or auditing a repository's foundational docs (docs/charter.md, docs/operating-principles.md, docs/roadmap.md, docs/glossary.md) through structured intent elicitation.
 ---
 
-# Project Charter & Spine
+# Project Charter & Foundational Docs
 
-Every software repository needs four foundational documents—the **project spine**—so a maintainer, contributor, or coding agent can understand what the project is for, what it refuses to own, how trade-offs are decided, what comes next, and what its terms mean without reverse-engineering source code.
+Every software repository needs four foundational documents so a maintainer, contributor, or coding agent can understand what the project is for, what it refuses to own, how trade-offs are decided, what comes next, and what its terms mean without reverse-engineering source code.
 
-## The Project Spine
+## Foundational Docs
 
 | File | Owns |
 | :--- | :--- |
@@ -16,7 +16,7 @@ Every software repository needs four foundational documents—the **project spin
 | `docs/roadmap.md` | Canonical primary roadmap (priority and sequencing rationale), linking any area or subsystem roadmaps (`docs/roadmaps/<area>.md` or `docs/<area>/roadmap.md`). |
 | `docs/glossary.md` | Domain terms with explicit boundary exclusions (see `vantage-docs` *Defined Terms* and `engineering-principles` `lawyer-mode`). |
 
-Also add a one-line docs pointer near the top of `AGENTS.md` so contributors and agents without external skills installed find the spine immediately:
+Also add a one-line docs pointer near the top of `AGENTS.md` so contributors and agents without external skills installed find the foundational docs immediately:
 
 ```markdown
 Docs: [charter](docs/charter.md), [operating principles](docs/operating-principles.md), [roadmap](docs/roadmap.md), [glossary](docs/glossary.md).
@@ -44,7 +44,7 @@ A repository's `docs/charter.md` and an orchestrator's pluggable workflow charte
 
 ## Elicitation Procedure
 
-Authoring a project spine is an intent-elicitation exercise, not a code-summarization task. Follow this sequence for whoever maintains the project:
+Authoring foundational docs is an intent-elicitation exercise, not a code-summarization task. Follow this sequence for whoever maintains the project:
 
 ### 1. Recon first ("Look Before You Ask")
 
@@ -68,7 +68,7 @@ When an elicited principle applies across projects rather than only to this repo
 
 ### 5. Write, absorb, and verify
 
-1. Write `docs/charter.md`, `docs/operating-principles.md`, `docs/roadmap.md` (migrating any misplaced root `roadmap.md` if appropriate), and `docs/glossary.md`. Keep external issue/ticket tracker IDs out of tracked spine docs (`docs/charter.md`, `docs/operating-principles.md`, `docs/roadmap.md`, and any `docs/roadmaps/*.md`) — tracker IDs belong in the tracker's own store.
+1. Write `docs/charter.md`, `docs/operating-principles.md`, `docs/roadmap.md` (migrating any misplaced root `roadmap.md` if appropriate), and `docs/glossary.md`. Keep external issue/ticket tracker IDs out of tracked foundational docs (`docs/charter.md`, `docs/operating-principles.md`, `docs/roadmap.md`, and any `docs/roadmaps/*.md`) — tracker IDs belong in the tracker's own store.
 2. Before retiring or deleting any proto-charter (`VISION.md`, `motivations.md`), perform a section-by-section absorption check (`doc-janitor`) and rewrite inbound links in the same change.
 3. Add the one-line `Docs:` pointer to `AGENTS.md`.
 4. Verify links and formatting with `vantage-check` (and any repository audit command).

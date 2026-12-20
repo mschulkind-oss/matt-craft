@@ -41,7 +41,7 @@ When two valid goals conflict, apply these tie-breakers in order:
 
 ## Standing Rulings
 
-- **2026-12-20 — Adjacent-neighbor charter framing and clean spine docs.** Project charters name only adjacent neighbors with real scope tension (generic role first, mainstream alternatives alongside companion tools) and keep tracked spine docs free of external tracker IDs.
+- **2026-12-20 — Adjacent-neighbor charter framing and clean foundational docs.** Project charters name only adjacent neighbors with real scope tension (generic role first, mainstream alternatives alongside companion tools) and keep tracked foundational docs free of external tracker IDs.
   - **Enforced by:** `skills/project-charter/SKILL.md` and [the charter](charter.md).
 - **2026-12-13 — Six-part principle card shape and briefing ceiling.** Every promoted general principle card uses the uniform six-part structure, and `briefing/document-lifecycle.md` stays ≤ 20 lines / ≤ 1,200 bytes.
   - **Enforced by:** `tests/engineering-principles.test.sh` and `tests/briefing.test.sh`.

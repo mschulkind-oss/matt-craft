@@ -9,7 +9,7 @@ summary: "Canonical definitions for matt-craft terms with explicit boundary excl
 
 Canonical definitions for `matt-craft` domain terms. Each definition must survive substitution in specs and skills; exclusions mark the boundary against neighboring concepts.
 
-- **Project Spine** *(coined here)* — The four foundational repository documents (`docs/charter.md`, `docs/operating-principles.md`, `docs/roadmap.md`, `docs/glossary.md`) plus a one-line `Docs:` pointer in `AGENTS.md`.
+- **Foundational Docs** — The four foundational repository documents (`docs/charter.md`, `docs/operating-principles.md`, `docs/roadmap.md`, `docs/glossary.md`) plus a one-line `Docs:` pointer in `AGENTS.md`.
   - *Does not include:* Per-feature design docs, implementation plans, or external issue-tracker queues.
 - **Document Lifecycle** — The progression of tracked engineering Markdown from exploration (`research` / `brainstorming` / `user-stories`) through settled decisions (`design-doc`), grounded build plans (`implementation-plan`), prioritization (`roadmap`), and evergreen system references (`system-doc` / `doc-constellation`).
   - *Does not include:* Ephemeral chat transcripts or external ticket comments.

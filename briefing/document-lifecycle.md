@@ -2,7 +2,7 @@
 
 Read the owning skill before writing any engineering document:
 
-- `project-charter` — project spine (`docs/charter.md`, `docs/operating-principles.md`, `docs/roadmap.md`, `docs/glossary.md`).
+- `project-charter` — foundational docs (`docs/charter.md`, `docs/operating-principles.md`, `docs/roadmap.md`, `docs/glossary.md`).
 - `design-doc` — architecture, trade-offs, and open decisions; companion `implementation-plan` for build detail.
 - `system-doc` / `doc-constellation` — shipped system reference; built designs graduate here and are deleted.
 - `architecture-realignment` — recover drifted architecture or adopt legacy code.
