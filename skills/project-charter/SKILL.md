@@ -48,7 +48,7 @@ Authoring a project spine is an intent-elicitation exercise, not a code-summariz
 
 ### 1. Recon first ("Look Before You Ask")
 
-Read `README.md`, `AGENTS.md`, any existing proto-charters (`VISION.md`, `motivations.md`, `founding.md`, `direction.md`), existing principle or ruling docs, and recent design docs or roadmaps. Treat existing source code as forensic evidence of what currently runs, not as authority for what the maintainer intends (`architecture-realignment`). Summarize what the repository already claims and flag contradictions, missing neighbor boundaries, or unstated ephemerality assumptions before asking anything.
+Read `README.md`, `AGENTS.md`, any existing proto-charters (`VISION.md`, `motivations.md`, `founding.md`, `direction.md`), existing principle or ruling docs, and recent design docs or roadmaps. When the repository belongs to a larger suite or has known adjacent tools, also read their published `docs/charter.md` (via public repository URLs or a shared charter catalog) before asking questions so audience, terminology, and neighbor seams stay aligned instead of drifting across repositories. Treat existing source code as forensic evidence of what currently runs, not as authority for what the maintainer intends (`architecture-realignment`). Summarize what the repository already claims and flag contradictions, missing neighbor boundaries, or unstated ephemerality assumptions before asking anything.
 
 ### 2. Socratic elicitation (one question at a time)
 
@@ -68,7 +68,7 @@ When an elicited principle applies across projects rather than only to this repo
 
 ### 5. Write, absorb, and verify
 
-1. Write `docs/charter.md`, `docs/operating-principles.md`, `docs/roadmap.md` (migrating any misplaced root `roadmap.md` if appropriate), and `docs/glossary.md`.
+1. Write `docs/charter.md`, `docs/operating-principles.md`, `docs/roadmap.md` (migrating any misplaced root `roadmap.md` if appropriate), and `docs/glossary.md`. Keep external issue/ticket tracker IDs out of tracked spine docs (`docs/charter.md`, `docs/operating-principles.md`, `docs/roadmap.md`, and any `docs/roadmaps/*.md`) — tracker IDs belong in the tracker's own store.
 2. Before retiring or deleting any proto-charter (`VISION.md`, `motivations.md`), perform a section-by-section absorption check (`doc-janitor`) and rewrite inbound links in the same change.
 3. Add the one-line `Docs:` pointer to `AGENTS.md`.
 4. Verify links and formatting with `vantage-check` (and any repository audit command).
