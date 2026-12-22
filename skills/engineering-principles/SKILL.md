@@ -18,7 +18,8 @@ review, or apply it to the thing you are about to ship.
 
 **Cite the card, don't restate it.** When a rule belongs in another skill's checklist, that skill
 carries the sharp test in short form and names the card. Two copies of a rule drift; one copy and a
-citation do not.
+citation do not. When adding or revising a principle in a repository's `docs/operating-principles.md`,
+sweep active design docs for compliance using `project-charter`'s propagation step.
 
 **Some principles are already specified elsewhere**, and deliberately get no card here — see
 *Specified by sibling skills* below. Adding a card for those would create the second copy this

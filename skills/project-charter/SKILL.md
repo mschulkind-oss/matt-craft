@@ -72,3 +72,16 @@ When an elicited principle applies across projects rather than only to this repo
 2. Before retiring or deleting any proto-charter (`VISION.md`, `motivations.md`), perform a section-by-section absorption check (`doc-janitor`) and rewrite inbound links in the same change.
 3. Add the one-line `Docs:` pointer to `AGENTS.md`.
 4. Verify links and formatting with `vantage-check` (and any repository audit command).
+
+---
+
+## Propagating Principle Changes to Design Docs
+
+Whenever an adopted principle, local invariant, trade-off tie-breaker, or standing ruling in `docs/operating-principles.md` is added, revised, or retired, bring the repository's active design docs into compliance in the same pass:
+
+1. **Fan out cheap scouts:** Launch cheap, read-only search/scout passes across `docs/design/`, `docs/plans/`, `docs/reference/`, and `docs/roadmap.md` (skipping `archive/`) to locate every document referencing the affected concept, relying on the retired behavior, or contradicting the new rule.
+2. **Reconcile with judgment (never blind find-and-replace):**
+   - **Direct compliance update:** For straightforward stale assumptions, thresholds, or wording, update the active design doc and record the adjustment in its decision ledger.
+   - **Real trade-off or architectural tension:** Open or update an explicit Open Question (`OQ-*`) in the design doc and surface it to the maintainer rather than silently rewriting architecture.
+   - **Shipped code now out of compliance:** Record a follow-up migration or repair item on `docs/roadmap.md` (keeping system and reference docs truthful about what currently runs until the code changes).
+3. **Verify:** Run `vantage-check` (and any repository audit command) so links, status lines, and open-question ledgers stay clean.
