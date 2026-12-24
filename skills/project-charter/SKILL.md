@@ -14,7 +14,7 @@ Every software repository needs four foundational documents so a maintainer, con
 | `docs/charter.md` | Core value / thesis, working model or pillars, state/storage/ephemerality model, non-goals, and a **"What Stays Out"** boundary table naming adjacent tools or layers. |
 | `docs/operating-principles.md` | Adopted general principles (inline 1-sentence rule + sharp test + canonical link) and project-specific invariants, trade-off tie-breakers, and dated standing rulings with **Enforced by:** notes. |
 | `docs/roadmap.md` | Canonical primary roadmap (priority and sequencing rationale), linking any area or subsystem roadmaps (`docs/roadmaps/<area>.md` or `docs/<area>/roadmap.md`). |
-| `docs/glossary.md` | Domain terms with explicit boundary exclusions (see `vantage-docs` *Defined Terms* and `engineering-principles` `lawyer-mode`). |
+| `docs/glossary.md` | Domain terms with explicit boundary exclusions (see `vantage-docs` *Defined Terms* and `engineering-principles` `definitions-survive-substitution`). |
 
 Also add a one-line docs pointer near the top of `AGENTS.md` so contributors and agents without external skills installed find the foundational docs immediately:
 
@@ -35,7 +35,7 @@ A repository's `docs/charter.md` and an orchestrator's pluggable workflow charte
 
 ### Operating Principles: Two Valid Shapes
 
-1. **Adopted general principles (never duplicate full prose):** List only the general principles from `engineering-principles` that actively govern this repository in a compact table carrying the **1-sentence rule + sharp test inline** alongside a link to the canonical card. External contributors and cold agents get actionable rules without fetching external docs, while the full doctrine stays single-source.
+1. **Adopted general principles (never duplicate full prose):** List only the general principles from `engineering-principles` that actively govern this repository in a compact table carrying the **1-sentence rule + sharp test inline** alongside a link to the canonical card. External contributors and cold agents get actionable rules without fetching external docs, while the full doctrine stays single-source. Always re-read each cited principle card's sharp test in-turn before quoting or summarizing it, rather than paraphrasing from memory or a compacted summary.
 2. **Project-specific invariants & standing rulings:**
    - **Single-file shape** (small and medium repos): state all project-specific invariants, trade-off tie-breakers, and dated standing rulings directly in `docs/operating-principles.md`, each naming what enforces it today (type, test, CI check, or convention).
    - **Index / summary shape** (large repos with deep `docs/reference/*` principle or ruling pages): keep `docs/operating-principles.md` as the concise top-level index summarizing each invariant or ruling in one line and linking the canonical reference page.

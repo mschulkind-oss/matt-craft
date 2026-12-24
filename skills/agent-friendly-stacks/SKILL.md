@@ -5,7 +5,7 @@ description: Use when choosing a language stack, setting up a local dev or test 
 
 # Agent-Friendly Stacks & Feedback Loops
 
-**Last reviewed:** 2026-12-14
+**Last reviewed:** 2026-12-23
 
 > [!NOTE]
 > **Worked examples, not prescriptions.** Every tool, library, and language below is a concrete
@@ -114,7 +114,12 @@ lists, or a shared metrics service.
 | Concern | Example pick | Rationale |
 | :--- | :--- | :--- |
 | Package manager | [`pnpm`](https://pnpm.io) | Fast, disk-efficient, strict dependency resolution by default. |
-| Frameworks | [Next.js](https://nextjs.org) (web), [Expo](https://expo.dev) (mobile) | First-class TypeScript, HMR live reload, and predictable routing. |
+| Web SPA (default) | [React 19](https://react.dev) + [Vite](https://vite.dev) + [TypeScript](https://www.typescriptlang.org) (`strict: true`) | Fast HMR, strict type checking, and clean client-side builds without hand-rolled DOM plumbing. |
+| Styling & tokens | [Tailwind CSS v4](https://tailwindcss.com) (`@tailwindcss/vite`, CSS-first `@theme` tokens) | Single-source design tokens in CSS without a separate config file or monolithic stylesheet sprawl. |
+| UI components & feedback | [shadcn/ui](https://ui.shadcn.com) (owned-in-repo components on [Radix UI](https://www.radix-ui.com) or [Base UI](https://base-ui.com) primitives), [Lucide](https://lucide.dev) icons, [Sonner](https://sonner.emilkowal.ski) toasts | Accessible, customizable primitives owned directly in the repo rather than locked behind opaque wrapper libraries. |
+| State management | [Zustand](https://zustand-demo.pmnd.rs) (client state), [TanStack Query](https://tanstack.com/query) (server state) | Minimal boilerplate with clear separation between local UI state and cached async server state. |
+| Testing | [Vitest](https://vitest.dev) + [`@testing-library/react`](https://testing-library.com/docs/react-testing-library/intro/), [Playwright](https://playwright.dev) | Fast unit/component tests in Vitest paired with real-browser E2E coverage in Playwright. |
+| Full-stack / mobile | [Next.js](https://nextjs.org) (SSR/full-stack web), [Expo](https://expo.dev) (mobile) | First-class TypeScript, HMR live reload, and predictable routing when SSR or native mobile is needed. |
 
 ---
 

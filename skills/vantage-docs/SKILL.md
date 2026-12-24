@@ -260,7 +260,7 @@ Fail any of the three and you do not have a term, you have a placeholder. Define
 **The substitution test.** Replace every defined term in a passage with its definition. The prose
 must still parse, and must still claim exactly what it claimed. Where it stops doing so, the
 definition is incomplete or the term was carrying meaning the definition does not state — see
-**`engineering-principles`**, `lawyer-mode`.
+**`engineering-principles`**, `definitions-survive-substitution`.
 
 ### Code is never the definition
 
@@ -282,7 +282,7 @@ The other half of the standard, and the more commonly broken half:
 
 **The delete test.** Delete the concept — the page, the layer, the abstraction, the field — and
 name what breaks. If nothing breaks, it had no consumer, and its presence was a decision nobody
-made — see **`engineering-principles`**, `lawyer-mode`.
+made — see **`engineering-principles`**, `definitions-survive-substitution`.
 
 The goal is **less undefined jargon, not more defined jargon.** A term of art earns its place only by being *more precise* than the plain phrase — never by being shorter, and never by sounding more serious.
 

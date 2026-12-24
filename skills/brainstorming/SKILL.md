@@ -1,11 +1,68 @@
 ---
 name: brainstorming
-description: Use when a user wants to explore, compare, or rank ideas before choosing a direction.
+description: Use when exploring, comparing, or ranking ideas, or interactively clarifying requirements and approaches before designing or building something non-trivial.
 ---
 
 # Brainstorming
 
-Maintain the document where a design space gets worked out over many sessions: the ideas, what each one costs, which ones survive, and what is still undecided.
+Brainstorming serves two jobs: **interactive pre-build discovery** (clarifying what the user actually wants and comparing approaches before committing to a design) and **maintaining a living idea catalog** (making ideas decidable across sessions). Pick the mode that matches the moment; skip discovery altogether when the request is already small and clear.
+
+---
+
+## Mode 1: Interactive Pre-Build Discovery
+
+Use this mode when someone wants to build or change something non-trivial and key intent, scope, or trade-offs are still unsettled.
+
+### Fast paths — skip the interview when it adds no value
+
+Before asking anything, check what you already know:
+
+- **Everything that matters is in the request** (a quick, clear task): do it, and report what you did.
+- **A small standalone script or one-file tool** where omitted details have obvious defaults: build it, and state which defaults you chose so the user can adjust if needed.
+- **A small fix or tweak whose whole diff fits in one message:** show the proposed change, explain why in one line, and ask for a yes; once approved, apply it directly (test-first where behavior changes) without writing a design doc or plan.
+- **The user opts out of questions:** state any significant implementation choices (platform, language, medium) in one plain line and proceed through the normal workflow.
+
+### Look before you ask
+
+In an existing project, or when given a spec, plan, or file pointers, read the relevant code and docs first until you can explain how the area works today and what the change touches. Never ask what the repository or the user's context already answers, and never reopen settled decisions.
+
+### Your first message
+
+- **Detailed request or spec:** summarize what you understood in ~200 words (what it is, who it serves, why, and what your recon found — constraints, conflicts, or a simpler path), invite corrections, and ask the single highest-leverage open question. If nothing is open and one sensible approach fits, state the short design inline and ask for approval.
+- **Open-ended request:** ask one open question in the user's own terms about the biggest unsettled point, and say what the answer would change about what gets built.
+- **Non-blocking offer:** if the user did not explicitly ask to brainstorm, end with a one-line opt-out ("Or if you'd rather I just dive in, say so.").
+
+### The Socratic interview
+
+1. **Ask one question at a time.** Build each question on the user's last answer or what you found in the repo.
+2. **Keep questions open until the *why* is clear.** Avoid steering with option menus before you know what the user is optimizing for. Once the *why* is clear and real alternatives exist, sketch 2–3 concrete options with trade-offs and name your pick.
+3. **Play back in 200–300 word chunks.** As each piece settles, play it back cleanly, separating what the user stated from defaults you proposed, and ask what is wrong or missing.
+4. **Separate what vs. how.** When the user specifies outcomes rather than implementation details, make sensible tool/medium calls grounded in the existing codebase, state each call in one line, and record it as your call.
+5. **Offer a throwaway spike when cheap code beats talk.** If a quick prototype is the fastest way to learn whether something works, propose a throwaway spike (minimal/no tests, skip design/plan gates) and bring what it taught back into the conversation. Keeping spike code is a new decision that goes through normal design review.
+
+### Lay out approaches and hand off
+
+Once intent is clear and before writing a design doc or production code:
+
+1. **Compare 2–3 real approaches** in their own message, grounded in the repository, with trade-offs and a clear recommendation (or explain why only one approach fits).
+2. **Size the work:**
+   - **Small change:** write a short inline or repo design summary covering intent, constraints, chosen approach, and why alternatives were rejected; confirm approval before implementing.
+   - **Larger feature or system:** hand off to **`design-doc`** to capture settled decisions, open questions, and the decision ledger, then **`implementation-plan`** for the build hand-off.
+
+### Discovery red flags
+
+| Thought | Reality |
+| :--- | :--- |
+| "I'll offer a menu of what they might want" | Options steer before you know why. Ask an open question first. |
+| "I'll fill in silent defaults" | State every proposed default out loud so the user can reject it. |
+| "They said 'sounds good' to the idea" | Confirm the written design (short summary or `design-doc`) before writing production code. |
+| "The spike works, I'll ship it as-is" | Spikes are throwaway; keeping one requires normal design and test review. |
+
+---
+
+## Mode 2: Living Idea Catalog
+
+Use this mode to maintain the document where a design space gets worked out over many sessions: the ideas, what each one costs, which ones survive, and what is still undecided.
 
 **The failure mode this skill exists to prevent:** a pleasant, agreeable, ever-growing list of undifferentiated ideas that never converges on anything. Every entry sounds good, nothing is ranked, nothing is ruled out, no idea is checked against what is actually buildable, and the list is longer every session and no closer to a decision. That document is worse than no document, because it *looks* like progress.
 

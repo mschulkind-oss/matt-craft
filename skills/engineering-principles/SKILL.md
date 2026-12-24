@@ -35,7 +35,7 @@ library exists to prevent.
 
 | Card | The rule in one line |
 | :--- | :--- |
-| [`lawyer-mode`](references/lawyer-mode.md) | A defined term must survive substitution: replace it with its definition and the text still means the same thing. A concept must survive deletion: remove it and something named breaks. |
+| [`definitions-survive-substitution`](references/definitions-survive-substitution.md) | A defined term must survive substitution: replace it with its definition and the text still means the same thing. A concept must survive deletion: remove it and something named breaks. |
 
 ## Tier 2 — engineering and verification
 
@@ -74,7 +74,7 @@ These four are already fully specified in the tree. Read them where they live.
 | Human-reviewable design | `design-doc` — *Altitude*, *Completeness*, *The holes, by name*, *The gap test* |
 | Explain why the operator is needed | `design-doc` — *Phase 1: Open Questions* (what is a ruling, and what is work you owe) |
 | Decisions belong in durable documents | `design-doc` — *Phase 2* and the *Decision Ledger*; `roadmap` for ordering |
-| Concepts earn their place | `vantage-docs`, *Defined Terms* (the delete test also appears in `lawyer-mode`) |
+| Concepts earn their place | `vantage-docs`, *Defined Terms* (the delete test also appears in `definitions-survive-substitution`) |
 
 ## Deferred — named, not yet written
 

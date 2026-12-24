@@ -308,7 +308,7 @@ By requiring the designer and human owner to sign off on an explicit **`DELETE`*
 Three cross-cutting mechanisms hold the lifecycle together across every stage:
 
 ### 7.1 `engineering-principles`
-[`skills/engineering-principles/SKILL.md`](../../skills/engineering-principles/SKILL.md) provides the language-agnostic engineering laws enforced during `design-doc` deliberation, `architecture-realignment` gap analysis, and `implementation-plan` verification: explicit state ownership, one-writer rules, loud failure handling (no silent fallbacks), lawyer-mode delete and substitution tests for abstractions, and operator observability.
+[`skills/engineering-principles/SKILL.md`](../../skills/engineering-principles/SKILL.md) provides the language-agnostic engineering laws enforced during `design-doc` deliberation, `architecture-realignment` gap analysis, and `implementation-plan` verification: explicit state ownership, one-writer rules, loud failure handling (no silent fallbacks), substitution and delete tests for abstractions, and operator observability.
 
 ### 7.2 `vantage-docs` and `uvx vantage-check`
 [`skills/vantage-docs/SKILL.md`](../../skills/vantage-docs/SKILL.md) defines the rendering, linking, terminology, and planning-directive contract across all documents:

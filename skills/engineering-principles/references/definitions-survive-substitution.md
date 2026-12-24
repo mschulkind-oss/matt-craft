@@ -1,4 +1,4 @@
-# Lawyer Mode — definitions that survive substitution
+# Definitions Survive Substitution
 
 ## Definition
 
